@@ -1,9 +1,14 @@
-// Accounts stay hidden until you paste your Firebase web config below (see README, Part B).
-// These values are meant to be public; firestore.rules is what protects the data.
+// Cortical Care Investments
+// Firebase configuration
+
 window.CCI = {
-  firebase: null,
-  /* example:
-  firebase: { apiKey: "...", authDomain: "your-project.firebaseapp.com", projectId: "your-project", appId: "..." },
-  */
-  yahoo: false   // set true only after Yahoo is enabled in Firebase
+  firebase: {
+    apiKey: "AIzaSyBqKiAhdf0omwyFIgWZ34xzrzo9w9pSjs4",
+    authDomain: "cortical-care.firebaseapp.com",
+    projectId: "cortical-care",
+    storageBucket: "cortical-care.firebasestorage.app",
+    messagingSenderId: "870326575815",
+    appId: "1:870326575815:web:d8777d4a1f14b32d8354e2",
+    measurementId: "G-3GF4M6VP6H"
+  }
 };
